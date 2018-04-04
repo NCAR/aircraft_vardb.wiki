@@ -1,4 +1,7 @@
 Welcome to the aircraft_vardb wiki!
+### Documentation ###
+
+### Environment ###
 
 ### Dependencies ###
 
@@ -6,3 +9,5 @@ Welcome to the aircraft_vardb wiki!
  * log4cpp-devel
  * xerces-c-devel
  * boost-devel
+
+### Installation ###
