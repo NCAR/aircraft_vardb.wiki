@@ -5,3 +5,4 @@ Welcome to the aircraft_vardb wiki!
  * python-devel
  * log4cpp-devel
  * xerces-c-devel
+ * boost-devel
